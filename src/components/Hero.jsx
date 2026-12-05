@@ -99,14 +99,24 @@ export default function Hero() {
               {site.hero.blurb}
             </motion.p>
 
-            <motion.div {...enter(0.32)} className="mt-8 flex flex-wrap items-center gap-3">
-              <a href="#work" className="btn-primary group">
+            <motion.div
+              {...enter(0.32)}
+              className="mt-8 grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap sm:items-center sm:gap-3"
+            >
+              <a
+                href="#work"
+                className="btn-primary group w-full whitespace-nowrap px-3.5 py-3 text-[12.5px] sm:w-auto sm:px-6 sm:py-3.5 sm:text-sm"
+              >
                 View my work
-                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
-              <button type="button" onClick={downloadCV} className="btn-ghost group">
+              <button
+                type="button"
+                onClick={downloadCV}
+                className="btn-ghost group w-full whitespace-nowrap px-3.5 py-3 text-[12.5px] sm:w-auto sm:px-6 sm:py-3.5 sm:text-sm"
+              >
                 Download CV
-                <Download className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
+                <Download className="h-4 w-4 shrink-0 transition-transform group-hover:translate-y-0.5" />
               </button>
             </motion.div>
           </div>
