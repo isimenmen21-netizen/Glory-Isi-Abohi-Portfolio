@@ -31,22 +31,6 @@ export const site = {
     basedIn: 'Nigeria',
     focus: 'Product Design. UI/UX Design.',
   },
-  cv: {
-    summary:
-      'Product Designer and UI/UX Designer with a research-led approach to building intuitive, accessible digital products. Comfortable taking a product from discovery and user research through flows, wireframes, design systems and polished, developer-ready interfaces.',
-    skills: [
-      'Product Design',
-      'UI/UX Design',
-      'Design Systems',
-      'Prototyping',
-      'User Research',
-      'Accessibility',
-      'Figma',
-      'Design QA',
-    ],
-    tools: 'Figma · FigJam · Notion · Maze · Framer',
-    education: 'B.Sc. Anatomy',
-  },
 }
 
 const analytica = {

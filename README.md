@@ -1,6 +1,6 @@
 # Glory Isi Abohi — Portfolio
 
-A React + Tailwind CSS portfolio built from the Figma design. Dark, teal-accented, with scroll reveals, a tilting hero portrait, interactive capability tabs, case-study modals, a working contact form and a generated CV download.
+A React + Tailwind CSS portfolio built from the Figma design. Dark, teal-accented, with scroll reveals, a tilting hero portrait, interactive capability tabs, case-study modals, a working contact form and a downloadable resume.
 
 ## Run it
 
@@ -23,14 +23,14 @@ npm run preview
 - **Responsive layout** — desktop, tablet and mobile, with a full-screen mobile menu.
 - **Scroll effects** — top progress bar, reveal-on-scroll sections, active nav tracking, animated marquee, back-to-top.
 - **Interactions** — 3D tilt on the hero portrait, hover states on cards, animated capability tabs, case-study modals (Esc / backdrop close), copy-to-clipboard contact details.
-- **Working buttons** — every nav item scrolls to its section, "View my work" jumps to the work section, "Download CV" generates a PDF with `jsPDF`, project cards open a case-study modal, email/phone links use `mailto:` / `tel:`.
+- **Working buttons** — every nav item scrolls to its section, "View my work" jumps to the work section, "Download CV" downloads the PDF resume, project cards open a case-study modal, email/phone links use `mailto:` / `tel:`.
 - **Contact form** — validates, then either posts to an endpoint or opens the visitor's email app with the message prefilled.
 
 ## Where to edit content
 
 Almost all copy lives in `src/data/site.js`:
 
-- `site` — name, email, phone, location, social URLs, hero and about text, CV summary/skills.
+- `site` — name, email, phone, location, social URLs, hero and about text.
 - `projects` — the four case studies (descriptions, tags, roles, challenge/approach/outcome).
 - `capabilities` — the interactive tabs and their tool lists.
 
@@ -46,7 +46,7 @@ Replace them with higher-resolution exports at the same filenames and everything
 
 ## Social links
 
-`site.socials` currently points at the LinkedIn and GitHub home pages. Swap in the real profile URLs in `src/data/site.js`.
+`site.socials` in `src/data/site.js` holds the LinkedIn and Behance profile URLs used by the contact icons, mobile menu and footer.
 
 ## Contact form backend (optional)
 
@@ -60,7 +60,7 @@ The form will `POST` JSON (`name`, `email`, `subject`, `message`) to that URL.
 
 ## CV
 
-`src/lib/cv.js` builds the PDF from `site.cv` and the project list. Update the summary, skills and education there. The current education line (`B.Sc. Anatomy`) is the only detail carried over from the design — add dates or an institution if you want them.
+The resume is a static PDF at `public/Glory-Isi-Abohi-Resume.pdf`, served at `/Glory-Isi-Abohi-Resume.pdf`. The "Download CV" buttons download it via `src/lib/cv.js`. To update the resume, replace that file (keeping the name) or change `RESUME_PATH` in `src/lib/cv.js`.
 
 ## Tech
 
@@ -68,5 +68,4 @@ The form will `POST` JSON (`name`, `email`, `subject`, `message`) to that URL.
 - Tailwind CSS 3
 - Framer Motion
 - Lucide icons
-- jsPDF
 - Self-hosted Inter + JetBrains Mono (`public/fonts/`), so typography works offline and without Google Fonts.
