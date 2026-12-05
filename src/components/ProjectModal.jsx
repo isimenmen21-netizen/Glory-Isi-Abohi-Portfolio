@@ -124,6 +124,25 @@ export default function ProjectModal({ project, onClose }) {
                 {project.description}
               </p>
 
+              {project.link && (
+                <div className="mt-6">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn-primary"
+                  >
+                    {project.linkLabel || 'View case study'}
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                  {project.linkNote && (
+                    <p className="mono mt-2.5 text-[8px] text-slate-500">
+                      {project.linkNote}
+                    </p>
+                  )}
+                </div>
+              )}
+
               <dl className="mt-6 grid grid-cols-2 gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-4 sm:grid-cols-3">
                 <div>
                   <dt className="mono text-[8px] text-slate-500">Role</dt>
@@ -170,21 +189,10 @@ export default function ProjectModal({ project, onClose }) {
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3 border-t border-white/[0.07] pt-6">
-                <button type="button" onClick={startProject} className="btn-primary">
+                <button type="button" onClick={startProject} className="btn-ghost">
                   Start a similar project
                   <ArrowUpRight className="h-4 w-4" />
                 </button>
-                {project.link && (
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn-ghost"
-                  >
-                    Visit live site
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                )}
               </div>
             </div>
           </motion.div>

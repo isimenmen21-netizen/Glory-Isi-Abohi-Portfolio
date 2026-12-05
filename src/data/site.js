@@ -67,6 +67,9 @@ const analytica = {
   theme: '#2BB3A3',
   mock: 'browser',
   featured: true,
+  link: 'https://www.analyticahavenhub.org/',
+  linkLabel: 'Visit live website',
+  linkNote: 'Opens the live website',
   challenge:
     'The hub had outgrown a link-in-bio presence. It needed a credible digital home that could explain its programmes, attract partners and make joining feel simple — while staying easy for a small team to update.',
   approach: [
@@ -76,7 +79,6 @@ const analytica = {
   ],
   outcome:
     'A launch-ready platform that gives the hub a credible presence and a content system the team can grow without a designer in the loop for every page.',
-  link: '',
 }
 
 const tendali = {
@@ -86,12 +88,12 @@ const tendali = {
   tagline: 'The Smart Caregiving app',
   type: 'Mobile App',
   category: 'Product Design',
-  year: '2024',
+  year: '2026',
   role: 'Product Designer',
   focus: 'UX · UI · Mobile App',
   description:
-    'Tendali is an AI-powered mobile application designed for parents and caregivers to manage childcare more safely and efficiently. The app connects parents with verified nannies, supports daily activity tracking, and enhances communication between both sides using intelligent, automated features.',
-  tags: ['Health Tech', 'AI', 'Mobile'],
+    'Tendali is a thoughtfully designed caregiving platform that connects families with trusted caregivers, making access to quality care simpler, safer and more human-centered. It brings verified caregivers, daily activity updates and direct communication into one calm, reliable experience.',
+  tags: ['Caregiving', 'AI', 'Mobile'],
   media: '/images/tendali-media.png',
   preview: '/images/tendali-media.png',
   theme: '#C9C6F2',
@@ -106,7 +108,9 @@ const tendali = {
   ],
   outcome:
     "A calmer, more transparent caregiving experience that helps families make confident decisions and stay close to their child's day.",
-  link: '',
+  link: 'https://www.behance.net/gallery/241814539/UX-Case-Study-For-Tendali',
+  linkLabel: 'View case study',
+  linkNote: 'Opens on Behance',
 }
 
 const vendly = {
@@ -116,12 +120,12 @@ const vendly = {
   tagline: 'The Centralized Hub',
   type: 'E-Commerce',
   category: 'Product Design',
-  year: '2023',
+  year: '2026',
   role: 'Product Designer',
   focus: 'UX · UI · E-Commerce',
   description:
-    'A centralized hub that standardizes the luxury experience. Vendly creates a unified layer where any brand can be shopped with the same high-tier checkout experience, one single identity, and cross-brand logistics tracking.',
-  tags: ['E-Commerce', 'Luxury Retail', 'Design System'],
+    'Vendly is an online shopping app that brings multiple fashion and designer brand stores into one platform, allowing users to browse and shop directly from individual brand stores in one place. A unified checkout, single identity and cross-brand order tracking keep the luxury experience consistent from discovery to delivery.',
+  tags: ['E-Commerce', 'Fashion', 'Multi-brand'],
   media: '/images/vendly-media.png',
   preview: '/images/vendly-media.png',
   theme: '#B9BDC4',
@@ -136,7 +140,9 @@ const vendly = {
   ],
   outcome:
     'A single shopping layer that keeps the luxury feel consistent from discovery to delivery — and gives partner brands a shared standard to build on.',
-  link: '',
+  link: 'https://www.behance.net/gallery/256021175/Vendly',
+  linkLabel: 'View case study',
+  linkNote: 'Opens on Behance',
 }
 
 const zavixo = {
@@ -146,11 +152,11 @@ const zavixo = {
   tagline: 'An Event booking app',
   type: 'Event Booking',
   category: 'Product Design',
-  year: '2023',
+  year: '2026',
   role: 'Product Designer',
   focus: 'UX · UI · Mobile App',
   description:
-    'An event booking app that brings all local events into one trusted platform, making discovery simple and reliable. It presents event information in a clear, structured and scannable way so users can understand key details at a glance.',
+    'Zavixo is an event booking app that brings all local events into one trusted platform, making discovery simple and reliable. It presents event information in a clear, structured and scannable way so users can understand key details at a glance.',
   tags: ['Events', 'Marketplace', 'Mobile'],
   media: '/images/zavixo-media.png',
   preview: '/images/zavixo-media.png',
@@ -166,7 +172,9 @@ const zavixo = {
   ],
   outcome:
     'A trusted, single place to find what is happening nearby — with the details people need before they commit.',
-  link: '',
+  link: 'https://www.behance.net/gallery/259520559/Zavixo',
+  linkLabel: 'View case study',
+  linkNote: 'Opens on Behance',
 }
 
 export const featuredProject = analytica

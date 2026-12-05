@@ -46,7 +46,7 @@ export default function AllProjects({ onOpenProject }) {
 
                   <div className="mt-auto flex items-center justify-between border-t border-white/[0.06] pt-4">
                     <span className="mono text-[8px] text-slate-400">
-                      [ See app ]
+                      [ See more ]
                     </span>
                     <span className="grid h-8 w-8 place-items-center rounded-full border border-white/10 text-slate-300 transition duration-300 group-hover:border-mint/50 group-hover:bg-mint group-hover:text-[#04120C]">
                       <ArrowUpRight className="h-3.5 w-3.5" />
@@ -58,7 +58,7 @@ export default function AllProjects({ onOpenProject }) {
                   type="button"
                   onClick={() => onOpenProject(project)}
                   className="absolute inset-0 z-20 cursor-pointer"
-                  aria-label={`Open ${project.title} case study`}
+                  aria-label={`See more about ${project.title}`}
                 />
               </article>
             </Reveal>

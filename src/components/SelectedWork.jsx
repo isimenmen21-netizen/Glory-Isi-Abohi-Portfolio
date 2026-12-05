@@ -63,7 +63,7 @@ export default function SelectedWork({ onOpenProject }) {
                   onClick={() => onOpenProject(featured)}
                   className="group/btn mt-8 inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-[13px] font-semibold text-[#07101A] transition hover:bg-mint"
                 >
-                  View case study
+                  See more
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
                 </button>
 
@@ -139,7 +139,7 @@ export default function SelectedWork({ onOpenProject }) {
                   type="button"
                   onClick={() => onOpenProject(project)}
                   className="absolute inset-0 z-20 cursor-pointer"
-                  aria-label={`Open ${project.title} case study`}
+                  aria-label={`See more about ${project.title}`}
                 />
               </article>
             </Reveal>
