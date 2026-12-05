@@ -26,7 +26,7 @@ export default function SelectedWork({ onOpenProject }) {
           </div>
 
           <Reveal delay={0.1} className="hidden shrink-0 text-right sm:block">
-            <span className="mono text-[8px] text-slate-400">Product Design</span>
+            <span className="mono text-[10px] text-slate-400">Product Design</span>
             <div className="ml-auto mt-2 h-px w-16 bg-mint/60" />
           </Reveal>
         </div>
@@ -37,7 +37,7 @@ export default function SelectedWork({ onOpenProject }) {
 
             <div className="relative grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:items-center">
               <div>
-                <div className="mono text-[8.5px] text-slate-500">
+                <div className="mono text-[10.5px] text-slate-500">
                   {featured.index} — {featured.category}
                 </div>
                 <h3 className="mt-4 text-[clamp(1.8rem,3vw,2.4rem)] font-medium leading-tight tracking-[-0.02em] text-white">
@@ -51,7 +51,7 @@ export default function SelectedWork({ onOpenProject }) {
                   {featured.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[10px] text-slate-300"
+                      className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[11.5px] text-slate-300"
                     >
                       {tag}
                     </span>
@@ -67,12 +67,12 @@ export default function SelectedWork({ onOpenProject }) {
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
                 </button>
 
-                <dl className="mt-8 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 border-t border-white/[0.07] pt-5 text-[11px]">
-                  <dt className="mono text-[8px] text-slate-500">Role</dt>
+                <dl className="mt-8 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 border-t border-white/[0.07] pt-5 text-[12px]">
+                  <dt className="mono text-[10px] text-slate-500">Role</dt>
                   <dd className="text-slate-300">{featured.role}</dd>
-                  <dt className="mono text-[8px] text-slate-500">Focus</dt>
+                  <dt className="mono text-[10px] text-slate-500">Focus</dt>
                   <dd className="text-slate-300">{featured.focus}</dd>
-                  <dt className="mono text-[8px] text-slate-500">Year</dt>
+                  <dt className="mono text-[10px] text-slate-500">Year</dt>
                   <dd className="text-slate-300">{featured.year}</dd>
                 </dl>
               </div>
@@ -84,7 +84,7 @@ export default function SelectedWork({ onOpenProject }) {
                     <span className="h-1.5 w-1.5 rounded-full bg-[#FF5F57]" />
                     <span className="h-1.5 w-1.5 rounded-full bg-[#FEBC2E]" />
                     <span className="h-1.5 w-1.5 rounded-full bg-[#28C840]" />
-                    <span className="mx-auto rounded bg-white/[0.04] px-6 py-0.5 font-mono text-[7px] text-slate-500">
+                    <span className="mx-auto rounded bg-white/[0.04] px-6 py-0.5 font-mono text-[9px] text-slate-500">
                       analyticahaven.com
                     </span>
                   </div>
@@ -105,7 +105,7 @@ export default function SelectedWork({ onOpenProject }) {
             <Reveal key={project.id} delay={index * 0.08}>
               <article className="group relative overflow-hidden rounded-[26px] border border-white/10 bg-[#070D15] p-7 transition duration-500 hover:border-mint/30 sm:min-h-[400px]">
                 <div className="relative z-10 max-w-[80%] sm:max-w-[62%]">
-                  <div className="mono text-[8.5px] text-slate-500">
+                  <div className="mono text-[10.5px] text-slate-500">
                     0{index + 2} / {project.category}
                   </div>
                   <h3 className="mt-4 text-3xl font-medium tracking-[-0.02em] text-white">
@@ -115,7 +115,7 @@ export default function SelectedWork({ onOpenProject }) {
                     {project.description}
                   </p>
                   <div className="mt-6 inline-flex items-center gap-2 rounded-md border border-white/10 bg-white/[0.02] px-2.5 py-1.5">
-                    <span className="mono text-[8px] text-slate-300">
+                    <span className="mono text-[10px] text-slate-300">
                       [{project.tags[0]}]
                     </span>
                     <ArrowUpRight className="h-3 w-3 text-slate-400" />

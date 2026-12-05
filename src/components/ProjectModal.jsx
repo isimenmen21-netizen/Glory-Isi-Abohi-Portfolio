@@ -5,7 +5,7 @@ import { ArrowUpRight, ExternalLink, X } from 'lucide-react'
 function Block({ title, children }) {
   return (
     <div className="mt-8">
-      <h4 className="mono text-[8px] text-mint/70">{title}</h4>
+      <h4 className="mono text-[10px] text-mint/70">{title}</h4>
       <div className="mt-3 text-[13px] leading-[1.75] text-slate-400">{children}</div>
     </div>
   )
@@ -105,7 +105,7 @@ export default function ProjectModal({ project, onClose }) {
               </button>
 
               <div className="absolute bottom-4 left-5">
-                <span className="rounded-full border border-white/20 bg-black/35 px-3 py-1 font-mono text-[8px] uppercase tracking-[0.16em] text-white backdrop-blur-md">
+                <span className="rounded-full border border-white/20 bg-black/35 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white backdrop-blur-md">
                   {project.index} / {project.category}
                 </span>
               </div>
@@ -136,7 +136,7 @@ export default function ProjectModal({ project, onClose }) {
                     <ExternalLink className="h-4 w-4" />
                   </a>
                   {project.linkNote && (
-                    <p className="mono mt-2.5 text-[8px] text-slate-500">
+                    <p className="mono mt-2.5 text-[10px] text-slate-500">
                       {project.linkNote}
                     </p>
                   )}
@@ -145,15 +145,15 @@ export default function ProjectModal({ project, onClose }) {
 
               <dl className="mt-6 grid grid-cols-2 gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-4 sm:grid-cols-3">
                 <div>
-                  <dt className="mono text-[8px] text-slate-500">Role</dt>
+                  <dt className="mono text-[10px] text-slate-500">Role</dt>
                   <dd className="mt-1.5 text-[12px] text-slate-200">{project.role}</dd>
                 </div>
                 <div>
-                  <dt className="mono text-[8px] text-slate-500">Focus</dt>
+                  <dt className="mono text-[10px] text-slate-500">Focus</dt>
                   <dd className="mt-1.5 text-[12px] text-slate-200">{project.focus}</dd>
                 </div>
                 <div>
-                  <dt className="mono text-[8px] text-slate-500">Year</dt>
+                  <dt className="mono text-[10px] text-slate-500">Year</dt>
                   <dd className="mt-1.5 text-[12px] text-slate-200">{project.year}</dd>
                 </div>
               </dl>
@@ -181,7 +181,7 @@ export default function ProjectModal({ project, onClose }) {
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[10px] text-slate-300"
+                    className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[11.5px] text-slate-300"
                   >
                     {tag}
                   </span>

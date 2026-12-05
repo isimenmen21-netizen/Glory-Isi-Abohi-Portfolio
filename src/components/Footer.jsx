@@ -12,12 +12,12 @@ const navItems = [
 const experienceItems = ['Product', 'Design', 'UX', 'UI']
 
 function ColumnTitle({ children }) {
-  return <div className="mono text-[8px] text-slate-500">{children}</div>
+  return <div className="mono text-[10px] text-slate-500">{children}</div>
 }
 
 function FooterLink({ children, onClick, href, external = false }) {
   const classes =
-    'group inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.12em] text-slate-300 transition hover:text-mint'
+    'group inline-flex items-center gap-1.5 text-[12px] uppercase tracking-[0.12em] text-slate-300 transition hover:text-mint'
 
   if (href) {
     return (
@@ -65,11 +65,11 @@ export default function Footer() {
           <div>
             <Logo onClick={() => go('home')} />
 
-            <p className="mono mt-6 text-[8px] text-slate-400">
+            <p className="mono mt-6 text-[10px] text-slate-400">
               Product Design × UI/UX
             </p>
 
-            <p className="mt-4 flex items-center gap-2 text-[10px] text-slate-500">
+            <p className="mt-4 flex items-center gap-2 text-[11.5px] text-slate-500">
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-mint" />
               Building at the intersection of design + systems
             </p>
@@ -102,6 +102,9 @@ export default function Footer() {
             <div className="mt-5 flex flex-col gap-3">
               <FooterLink href={site.socials.linkedin} external>
                 LinkedIn
+              </FooterLink>
+              <FooterLink href={site.socials.behance} external>
+                Behance
               </FooterLink>
               <FooterLink href={`mailto:${site.email}`}>Email</FooterLink>
             </div>

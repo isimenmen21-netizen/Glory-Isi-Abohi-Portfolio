@@ -36,7 +36,7 @@ export default function About() {
             </div>
 
             <div className="absolute -bottom-4 -right-3 rounded-2xl border border-white/10 bg-[#080F18]/95 px-5 py-4 backdrop-blur-xl sm:-right-5">
-              <div className="mono text-[8px] text-slate-500">Based in</div>
+              <div className="mono text-[10px] text-slate-500">Based in</div>
               <div className="mt-1 text-sm text-slate-200">{about.basedIn}</div>
             </div>
           </Reveal>
@@ -61,11 +61,11 @@ export default function About() {
             <Reveal delay={0.2}>
               <div className="mt-10 grid gap-6 border-t border-white/[0.07] pt-8 sm:grid-cols-2">
                 <div>
-                  <div className="mono text-[8px] text-slate-500">Based in</div>
+                  <div className="mono text-[10px] text-slate-500">Based in</div>
                   <p className="mt-2 text-sm text-slate-300">{about.basedIn}</p>
                 </div>
                 <div>
-                  <div className="mono text-[8px] text-slate-500">Focus</div>
+                  <div className="mono text-[10px] text-slate-500">Focus</div>
                   <p className="mt-2 text-sm text-mint">{about.focus}</p>
                 </div>
               </div>

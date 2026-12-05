@@ -3,7 +3,6 @@ import {
   ArrowUpRight,
   Check,
   Copy,
-  Github,
   Linkedin,
   Loader2,
   Mail,
@@ -13,6 +12,7 @@ import {
 } from 'lucide-react'
 import { site } from '../data/site'
 import Reveal from './Reveal'
+import BehanceIcon from './BehanceIcon'
 import { useToast } from './Toast'
 
 const emptyForm = { name: '', email: '', subject: '', message: '' }
@@ -147,7 +147,7 @@ export default function Contact() {
                     </div>
 
                     <div className="min-w-0">
-                      <div className="mono text-[8px] text-slate-400">{label}</div>
+                      <div className="mono text-[10px] text-slate-400">{label}</div>
                       {href ? (
                         <a
                           href={href}
@@ -177,7 +177,7 @@ export default function Contact() {
 
             <Reveal delay={0.2}>
               <div className="mt-8 flex items-center gap-3">
-                <span className="text-[11px] text-slate-500">Socials:</span>
+                <span className="text-[12px] text-slate-500">Socials:</span>
                 <a
                   href={site.socials.linkedin}
                   target="_blank"
@@ -188,17 +188,17 @@ export default function Contact() {
                   <Linkedin className="h-4 w-4" />
                 </a>
                 <a
-                  href={site.socials.github}
+                  href={site.socials.behance}
                   target="_blank"
                   rel="noreferrer"
-                  aria-label="GitHub"
+                  aria-label="Behance"
                   className="grid h-10 w-10 place-items-center rounded-xl border border-mint/20 bg-mint/5 text-mint transition hover:bg-mint hover:text-[#04120C]"
                 >
-                  <Github className="h-4 w-4" />
+                  <BehanceIcon className="h-4 w-4" />
                 </a>
                 <a
                   href={`mailto:${site.email}`}
-                  className="mono ml-1 text-[8px] text-slate-500 transition hover:text-mint"
+                  className="mono ml-1 text-[10px] text-slate-500 transition hover:text-mint"
                 >
                   Open to work
                 </a>
@@ -252,7 +252,7 @@ export default function Contact() {
                           className="field"
                         />
                         {errors.name && (
-                          <p className="mt-1.5 text-[10px] text-red-300">{errors.name}</p>
+                          <p className="mt-1.5 text-[11.5px] text-red-300">{errors.name}</p>
                         )}
                       </div>
 
@@ -272,7 +272,7 @@ export default function Contact() {
                           className="field"
                         />
                         {errors.email && (
-                          <p className="mt-1.5 text-[10px] text-red-300">{errors.email}</p>
+                          <p className="mt-1.5 text-[11.5px] text-red-300">{errors.email}</p>
                         )}
                       </div>
                     </div>
@@ -306,12 +306,12 @@ export default function Contact() {
                         className="field resize-none"
                       />
                       {errors.message && (
-                        <p className="mt-1.5 text-[10px] text-red-300">{errors.message}</p>
+                        <p className="mt-1.5 text-[11.5px] text-red-300">{errors.message}</p>
                       )}
                     </div>
 
                     {status === 'error' && (
-                      <p className="rounded-lg border border-red-400/20 bg-red-400/5 px-3 py-2 text-[11px] text-red-300">
+                      <p className="rounded-lg border border-red-400/20 bg-red-400/5 px-3 py-2 text-[12px] text-red-300">
                         The message could not be sent. Please try again or email{' '}
                         <a href={`mailto:${site.email}`} className="underline">
                           {site.email}
@@ -338,7 +338,7 @@ export default function Contact() {
                       )}
                     </button>
 
-                    <p className="pt-1 text-center text-[10px] text-slate-500">
+                    <p className="pt-1 text-center text-[11.5px] text-slate-500">
                       Prefer email?{' '}
                       <a
                         href={`mailto:${site.email}`}
@@ -356,12 +356,12 @@ export default function Contact() {
 
         <Reveal delay={0.1}>
           <div className="mt-16 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 border-t border-white/[0.06] pt-8 text-center">
-            <span className="mono text-[8px] text-slate-500">
+            <span className="mono text-[10px] text-slate-500">
               Currently available for freelance & full-time
             </span>
             <a
               href={`mailto:${site.email}`}
-              className="group inline-flex items-center gap-1.5 text-[11px] text-slate-300 transition hover:text-mint"
+              className="group inline-flex items-center gap-1.5 text-[12px] text-slate-300 transition hover:text-mint"
             >
               Start a conversation
               <ArrowUpRight className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />

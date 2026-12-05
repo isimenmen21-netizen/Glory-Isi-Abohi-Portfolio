@@ -1,7 +1,7 @@
 export default function SectionLabel({ index, children, className = '' }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
-      <span className="mono text-[9px] text-mint/70">
+      <span className="mono text-[11px] text-mint/70">
         {index ? `${index} / ` : ''}
         {children}
       </span>

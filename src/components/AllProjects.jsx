@@ -30,7 +30,7 @@ export default function AllProjects({ onOpenProject }) {
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
-                  <span className="absolute left-4 top-4 rounded-full border border-white/25 bg-black/25 px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.16em] text-white backdrop-blur">
+                  <span className="absolute left-4 top-4 rounded-full border border-white/25 bg-black/25 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white backdrop-blur">
                     {project.type}
                   </span>
                 </div>
@@ -39,13 +39,13 @@ export default function AllProjects({ onOpenProject }) {
                   <h3 className="text-2xl font-medium tracking-[-0.02em] text-white">
                     {project.title}
                   </h3>
-                  <p className="mt-1 text-[11px] text-slate-500">{project.tagline}</p>
+                  <p className="mt-1 text-[12px] text-slate-500">{project.tagline}</p>
                   <p className="mt-3 line-clamp-5 min-h-[8.5em] text-[12.5px] leading-[1.7] text-slate-400">
                     {project.description}
                   </p>
 
                   <div className="mt-auto flex items-center justify-between border-t border-white/[0.06] pt-4">
-                    <span className="mono text-[8px] text-slate-400">
+                    <span className="mono text-[10px] text-slate-400">
                       [ See more ]
                     </span>
                     <span className="grid h-8 w-8 place-items-center rounded-full border border-white/10 text-slate-300 transition duration-300 group-hover:border-mint/50 group-hover:bg-mint group-hover:text-[#04120C]">

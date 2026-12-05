@@ -45,7 +45,7 @@ export default function Capabilities() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActive(index)}
-                className={`rounded-full border px-4 py-2 text-[11px] font-medium tracking-wide transition-all duration-300 ${
+                className={`rounded-full border px-4 py-2 text-[12px] font-medium tracking-wide transition-all duration-300 ${
                   isActive
                     ? 'border-mint bg-mint text-[#04120C] shadow-glow-sm'
                     : 'border-white/10 bg-white/[0.02] text-slate-400 hover:border-white/25 hover:text-slate-100'
@@ -81,7 +81,7 @@ export default function Capabilities() {
                   {current.tools.map((tool) => (
                     <span
                       key={tool}
-                      className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[10px] text-slate-400"
+                      className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[11.5px] text-slate-400"
                     >
                       {tool}
                     </span>

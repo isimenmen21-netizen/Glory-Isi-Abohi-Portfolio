@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Github, Linkedin, Menu, X } from 'lucide-react'
+import { ArrowUpRight, Linkedin, Menu, X } from 'lucide-react'
 import { site } from '../data/site'
 import Logo from './Logo'
+import BehanceIcon from './BehanceIcon'
 
 const links = [
   { label: 'Work', id: 'work' },
@@ -198,17 +199,17 @@ export default function Navbar() {
                     <Linkedin className="h-4 w-4" />
                   </a>
                   <a
-                    href={site.socials.github}
+                    href={site.socials.behance}
                     target="_blank"
                     rel="noreferrer"
-                    aria-label="GitHub"
+                    aria-label="Behance"
                     className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 text-slate-400 transition hover:border-mint/40 hover:text-mint"
                   >
-                    <Github className="h-4 w-4" />
+                    <BehanceIcon className="h-4 w-4" />
                   </a>
                   <a
                     href={`mailto:${site.email}`}
-                    className="mono ml-2 text-[9px] text-slate-500 hover:text-mint"
+                    className="mono ml-2 text-[11px] text-slate-500 hover:text-mint"
                   >
                     {site.email}
                   </a>

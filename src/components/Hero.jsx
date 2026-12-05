@@ -67,7 +67,7 @@ export default function Hero() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint opacity-60" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-mint" />
                 </span>
-                <span className="mono text-[8.5px] text-slate-300">
+                <span className="mono text-[10.5px] text-slate-300">
                   {site.availability}
                 </span>
               </div>
@@ -149,7 +149,7 @@ export default function Hero() {
 
                 <div className="absolute left-5 top-5">
                   <Code2 className="h-5 w-5 text-mint" />
-                  <div className="mono mt-3 text-[8.5px] leading-[1.8] tracking-[0.24em] text-slate-300">
+                  <div className="mono mt-3 text-[10.5px] leading-[1.8] tracking-[0.24em] text-slate-300">
                     Design.
                     <br />
                     Build.
@@ -173,7 +173,7 @@ export default function Hero() {
                       <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint opacity-60" />
                       <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-mint" />
                     </span>
-                    <span className="mono text-[7.5px] text-mint">Available</span>
+                    <span className="mono text-[9.5px] text-mint">Available</span>
                   </div>
                   <p className="mt-1.5 text-[13px] text-slate-200">
                     {site.availabilityNote}
@@ -193,7 +193,7 @@ export default function Hero() {
           href="#work"
           className="group mx-auto mt-12 flex w-max flex-col items-center gap-2"
         >
-          <span className="mono text-[8px] text-slate-500 transition group-hover:text-slate-300">
+          <span className="mono text-[10px] text-slate-500 transition group-hover:text-slate-300">
             Scroll to explore
           </span>
           <span className="grid h-8 w-8 place-items-center rounded-full border border-white/10 text-mint transition group-hover:border-mint/50 group-hover:bg-mint/5">

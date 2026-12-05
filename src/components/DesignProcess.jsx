@@ -59,7 +59,7 @@ export default function DesignProcess() {
                     <article className="group relative overflow-hidden rounded-2xl border border-[#1D3644] bg-gradient-to-r from-[#0B1D2A] via-[#0A1723] to-[#08131E] px-6 py-6 transition duration-300 hover:border-mint/30 hover:shadow-lift sm:px-8 sm:py-7">
                       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-mint/[0.05] via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                       <div className="relative">
-                        <span className="mono text-[9px] tracking-[0.18em] text-mint/80">
+                        <span className="mono text-[11px] tracking-[0.18em] text-mint/80">
                           {step.number}
                         </span>
                         <h3 className="mt-2 text-[1.15rem] font-semibold uppercase leading-none tracking-[0.01em] text-white sm:text-[1.3rem]">
@@ -69,7 +69,7 @@ export default function DesignProcess() {
                           {step.tags.map((tag) => (
                             <li
                               key={tag}
-                              className="mono text-[8.5px] uppercase tracking-[0.14em] text-slate-300"
+                              className="mono text-[10.5px] uppercase tracking-[0.14em] text-slate-300"
                             >
                               {tag}
                             </li>

@@ -9,8 +9,8 @@ export const site = {
   availability: 'Available for opportunities',
   availabilityNote: 'Open to exciting opportunities',
   socials: {
-    linkedin: 'https://www.linkedin.com/',
-    github: 'https://github.com/',
+    linkedin: 'https://www.linkedin.com/in/glory-ibhafidon/',
+    behance: 'https://www.behance.net/ef87d41b',
   },
   hero: {
     title: "Hi, I'm Glory.",
