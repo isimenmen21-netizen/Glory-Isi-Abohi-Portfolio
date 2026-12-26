@@ -2,7 +2,7 @@ export const site = {
   name: 'Glory Isi Abohi',
   shortName: 'Glory',
   role: 'Product Designer × UI/UX Designer',
-  email: 'isimmen21@gmail.com',
+  email: 'isimenmen21@gmail.com',
   phone: '+234 8071315232',
   phoneHref: '+2348071315232',
   location: 'Ogun, Nigeria',
